@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quid — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.65; color: #1c1c1e; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e8; background: #121214; } h1, h2 { color: #fff; } }
+  h1 { font-size: 1.7rem; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 1px solid rgba(128,128,128,.35); padding-bottom: .3em; }
+  .meta { color: #888; font-size: .9rem; }
+  .brand { color: #FF6B2B; }
+  .lang-switch { font-size: .85rem; margin-bottom: 1.2em; }
+  ul { padding-left: 1.2em; }
+  li { margin: .35em 0; }
+  a { color: #FF6B2B; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid rgba(128,128,128,.35); vertical-align: top; }
+</style>
+</head>
+<body>
+<p class="lang-switch">🌐 <a href="../">Italiano</a> · <strong>English</strong></p>
+<h1><span class="brand">Quid</span> — Privacy Policy</h1>
+<p class="meta">Last updated: July 4, 2026 · App version: 1.0 (closed testing)</p>
+
+<p>This policy describes how the <strong>Quid</strong> application (a personal finance management app, id <code>it.quid.app</code>) collects, uses, and protects your data, in accordance with Regulation (EU) 2016/679 ("GDPR").</p>
+
+<h2>1. Data Controller</h2>
+<p>Mattia Parlangeli — contact: <a href="mailto:parlangeli.mattia@gmail.com">parlangeli.mattia@gmail.com</a></p>
+
+<h2>2. Data We Collect</h2>
+<table>
+  <tr><th>Category</th><th>Data</th><th>Purpose</th></tr>
+  <tr><td>Account</td><td>Display name (first and last name, as entered by you), email address, and password (the latter managed securely by Firebase Authentication and never visible to the Controller)</td><td>Account creation, sign-in, and approval of your registration request</td></tr>
+  <tr><td>Usage plan</td><td>Account status (pending/approved) and plan type (basic or Pro)</td><td>Managing access to the service and plan features</td></tr>
+  <tr><td>Financial data you enter</td><td>Expenses, income, budgets, savings goals, categories, shared household/group data</td><td>Core app functionality</td></tr>
+  <tr><td>Uploaded documents</td><td>Payslips in PDF format (optional); identifying data within the text is <strong>automatically redacted</strong> before AI processing</td><td>Automatic extraction of salary data, at your request</td></tr>
+  <tr><td>Voice input</td><td>Microphone audio, <strong>processed exclusively on-device</strong>: the recording never leaves your phone; only the transcribed text is sent to our servers to interpret the expense</td><td>Quick voice-based expense entry (optional)</td></tr>
+  <tr><td>Technical data</td><td>User identifier and minimal server-side technical logs</td><td>Security, abuse prevention, usage limits</td></tr>
+  <tr><td>Usage statistics</td><td>App usage events and instance identifiers collected via <strong>Google Analytics for Firebase</strong> (e.g. screens visited, features used)</td><td>Aggregate usage analysis and service improvement; no advertising purpose</td></tr>
+</table>
+<p>Quid does <strong>not</strong> collect location data or contacts, and <strong>contains no advertising</strong>. Statistical data is not used for advertising or shared for marketing purposes.</p>
+
+<h2>3. Account Approval</h2>
+<p>During the closed testing phase, new registrations are subject to <strong>manual approval</strong> by the Controller, who for this purpose views, in an administration panel, only the display name, email, request status, plan type, registration date, and last sign-in date. The Controller does <strong>not</strong> access your financial data through this panel, which remains protected by the database's per-user access rules. The same panel is used to enable or disable the Pro plan.</p>
+
+<h2>4. Where Data Is Stored</h2>
+<p>Data is stored on <strong>Google Firebase / Google Cloud</strong> infrastructure (Firestore database and Cloud Storage), protected by access rules that allow each user to read and write only their own data. The app's APIs are hosted on <strong>Vercel</strong>.</p>
+
+<h2>5. Third-Party Services (Data Processors)</h2>
+<ul>
+  <li><strong>Google Firebase</strong> (Google Ireland Ltd.) — authentication, database, file storage, and usage statistics (Google Analytics for Firebase). <a href="https://firebase.google.com/support/privacy">Firebase Privacy</a></li>
+  <li><strong>Vercel Inc.</strong> — API hosting. <a href="https://vercel.com/legal/privacy-policy">Vercel Privacy</a></li>
+  <li><strong>Anthropic</strong> — AI processing of text you provide (e.g. payslip text or dictated expenses) to extract data from it; content is not used to train models. <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy</a></li>
+</ul>
+<p>No data is sold or transferred to third parties for marketing purposes.</p>
+
+<h2>6. Legal Basis</h2>
+<p>Processing is based on the performance of the service you requested (GDPR art. 6.1.b) and, for optional features such as payslip uploads and voice input, on your explicit consent given by using the feature (GDPR art. 6.1.a), which you may withdraw at any time by discontinuing use or deleting the data.</p>
+
+<h2 id="deletion">7. Data Retention and Account Deletion</h2>
+<p>Data is retained for as long as you keep your account. You can delete individual data items directly within the app at any time.</p>
+<p>For <strong>complete and permanent account deletion</strong>, you have two options:</p>
+<ul>
+  <li><strong>From the app</strong>: Settings → Profile → "Delete account". Deletion is immediate and irreversible.</li>
+  <li><strong>Via email</strong>: write to <a href="mailto:parlangeli.mattia@gmail.com?subject=Quid%20account%20deletion%20request">parlangeli.mattia@gmail.com</a> from the address you registered with, with subject "Quid account deletion request". The request is processed within 30 days.</li>
+</ul>
+<p>In both cases, the following are deleted: your login account, all financial data (expenses, income, budgets, goals, asset data), uploaded documents and files (payslips, videos), and your user profile. Aggregate statistical data collected by Google Analytics for Firebase is not traceable to your deleted account and expires automatically per Google's retention terms. Any technical security logs are automatically rotated within a few days.</p>
+
+<h2>8. Your Rights (GDPR art. 15–22)</h2>
+<p>You have the right to access, rectify, erase, restrict, port, and object to the processing of your data. You may exercise these rights by writing to the contact above. You also have the right to lodge a complaint with the Italian Data Protection Authority (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>) or your local supervisory authority.</p>
+
+<h2>9. App Permissions</h2>
+<ul>
+  <li><strong>Microphone (RECORD_AUDIO)</strong>: used only when you activate voice expense entry. Audio is transcribed locally on-device and never uploaded.</li>
+  <li><strong>Internet</strong>: required to sync your data with your account.</li>
+</ul>
+
+<h2>10. Children</h2>
+<p>Quid is not intended for children under 16 and does not knowingly collect their data.</p>
+
+<h2>11. Security</h2>
+<p>All communications occur over HTTPS/TLS. Data access is protected by authentication and per-user database security rules. New accounts are subject to approval during the closed testing phase.</p>
+
+<h2>12. Changes</h2>
+<p>Any changes to this policy will be published on this page, with the date at the top updated accordingly.</p>
+</body>
+</html>
