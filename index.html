@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quid — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; line-height: 1.65; color: #1c1c1e; background: #fff; }
+  @media (prefers-color-scheme: dark) { body { color: #e6e6e8; background: #121214; } h1, h2 { color: #fff; } }
+  h1 { font-size: 1.7rem; margin-bottom: 0.2em; }
+  h2 { font-size: 1.15rem; margin-top: 2em; border-bottom: 1px solid rgba(128,128,128,.35); padding-bottom: .3em; }
+  .meta { color: #888; font-size: .9rem; }
+  .brand { color: #FF6B2B; }
+  ul { padding-left: 1.2em; }
+  li { margin: .35em 0; }
+  a { color: #FF6B2B; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { text-align: left; padding: 8px 10px; border: 1px solid rgba(128,128,128,.35); vertical-align: top; }
+</style>
+</head>
+<body>
+<h1><span class="brand">Quid</span> — Informativa sulla Privacy</h1>
+<p class="meta">Ultimo aggiornamento: 4 luglio 2026 · Versione app: 1.0 (test chiuso)</p>
+
+<p>La presente informativa descrive come l'applicazione <strong>Quid</strong> (app di gestione delle finanze personali, id <code>it.quid.app</code>) raccoglie, utilizza e protegge i tuoi dati, ai sensi del Regolamento (UE) 2016/679 ("GDPR").</p>
+
+<h2>1. Titolare del trattamento</h2>
+<p>Mattia Parlangeli — contatto: <a href="mailto:parlangeli.mattia@gmail.com">parlangeli.mattia@gmail.com</a></p>
+
+<h2>2. Dati raccolti</h2>
+<table>
+  <tr><th>Categoria</th><th>Dati</th><th>Finalità</th></tr>
+  <tr><td>Account</td><td>Indirizzo email e password (quest'ultima gestita in forma protetta da Firebase Authentication, mai visibile al Titolare)</td><td>Creazione e accesso all'account</td></tr>
+  <tr><td>Dati finanziari inseriti da te</td><td>Spese, entrate, budget, obiettivi di risparmio, categorie, dati di gruppi/famiglia condivisi</td><td>Funzionalità principali dell'app</td></tr>
+  <tr><td>Documenti caricati</td><td>Buste paga in PDF (facoltative)</td><td>Estrazione automatica dei dati stipendiali, su tua richiesta</td></tr>
+  <tr><td>Input vocale</td><td>Audio del microfono, <strong>elaborato esclusivamente sul dispositivo</strong>: la registrazione non lascia mai il telefono; solo il testo trascritto viene inviato ai nostri server per interpretare la spesa</td><td>Inserimento rapido delle spese a voce (facoltativo)</td></tr>
+  <tr><td>Dati tecnici</td><td>Identificativo utente, log tecnici minimi lato server (senza profilazione)</td><td>Sicurezza, prevenzione abusi, limiti di utilizzo</td></tr>
+</table>
+<p>Quid <strong>non</strong> raccoglie dati di localizzazione, contatti, pubblicità o identificatori di tracciamento. Non è presente alcuna pubblicità.</p>
+
+<h2>3. Dove sono conservati i dati</h2>
+<p>I dati sono conservati sull'infrastruttura <strong>Google Firebase / Google Cloud</strong> (database Firestore e Cloud Storage), protetti da regole di accesso che consentono a ciascun utente di leggere e scrivere esclusivamente i propri dati. Le API dell'app sono ospitate su <strong>Vercel</strong>.</p>
+
+<h2>4. Servizi di terze parti (responsabili del trattamento)</h2>
+<ul>
+  <li><strong>Google Firebase</strong> (Google Ireland Ltd.) — autenticazione, database, archiviazione file. <a href="https://firebase.google.com/support/privacy">Privacy Firebase</a></li>
+  <li><strong>Vercel Inc.</strong> — hosting delle API. <a href="https://vercel.com/legal/privacy-policy">Privacy Vercel</a></li>
+  <li><strong>Anthropic</strong> — elaborazione AI di testi da te forniti (es. testo della busta paga o della spesa dettata) per estrarne i dati; i contenuti non vengono usati per addestrare modelli. <a href="https://www.anthropic.com/legal/privacy">Privacy Anthropic</a></li>
+</ul>
+<p>Nessun dato viene venduto o ceduto a terzi per finalità di marketing.</p>
+
+<h2>5. Base giuridica</h2>
+<p>Il trattamento si fonda sull'esecuzione del servizio da te richiesto (art. 6.1.b GDPR) e, per le funzioni facoltative come il caricamento di buste paga e l'input vocale, sul tuo consenso espresso mediante l'uso della funzione (art. 6.1.a GDPR), revocabile in qualsiasi momento smettendo di usarla o eliminando i dati.</p>
+
+<h2>6. Conservazione ed eliminazione</h2>
+<p>I dati restano conservati finché mantieni l'account. Puoi eliminare i singoli dati direttamente dall'app in qualsiasi momento. Per l'<strong>eliminazione completa dell'account e di tutti i dati associati</strong>, scrivi a <a href="mailto:parlangeli.mattia@gmail.com">parlangeli.mattia@gmail.com</a>: la richiesta viene evasa entro 30 giorni.</p>
+
+<h2>7. I tuoi diritti (art. 15–22 GDPR)</h2>
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione. Puoi esercitarli scrivendo al contatto indicato sopra. Hai inoltre diritto di proporre reclamo al Garante per la Protezione dei Dati Personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+
+<h2>8. Permessi dell'app</h2>
+<ul>
+  <li><strong>Microfono (RECORD_AUDIO)</strong>: usato solo quando attivi l'inserimento vocale delle spese. L'audio è trascritto localmente sul dispositivo e mai caricato.</li>
+  <li><strong>Internet</strong>: necessario per sincronizzare i tuoi dati con il tuo account.</li>
+</ul>
+
+<h2>9. Minori</h2>
+<p>Quid non è destinata a minori di 16 anni e non ne raccoglie consapevolmente i dati.</p>
+
+<h2>10. Sicurezza</h2>
+<p>Tutte le comunicazioni avvengono tramite HTTPS/TLS. L'accesso ai dati è protetto da autenticazione e da regole di sicurezza per-utente sul database. I nuovi account sono soggetti ad approvazione durante la fase di test chiuso.</p>
+
+<h2>11. Modifiche</h2>
+<p>Eventuali modifiche a questa informativa saranno pubblicate su questa pagina con aggiornamento della data in alto.</p>
+</body>
+</html>
