@@ -32,24 +32,25 @@
 <h2>2. Dati raccolti</h2>
 <table>
   <tr><th>Categoria</th><th>Dati</th><th>Finalità</th></tr>
-  <tr><td>Account</td><td>Nome, cognome, indirizzo email e password (quest'ultima gestita in forma protetta da Firebase Authentication, mai visibile al Titolare)</td><td>Creazione dell'account, accesso e approvazione della richiesta di registrazione</td></tr>
+  <tr><td>Account</td><td>Nome visualizzato (nome e cognome, come inseriti da te), indirizzo email e password (quest'ultima gestita in forma protetta da Firebase Authentication, mai visibile al Titolare)</td><td>Creazione dell'account, accesso e approvazione della richiesta di registrazione</td></tr>
   <tr><td>Piano di utilizzo</td><td>Stato dell'account (in attesa/approvato) e tipo di piano (base o Pro)</td><td>Gestione dell'accesso al servizio e delle funzionalità del piano</td></tr>
   <tr><td>Dati finanziari inseriti da te</td><td>Spese, entrate, budget, obiettivi di risparmio, categorie, dati di gruppi/famiglia condivisi</td><td>Funzionalità principali dell'app</td></tr>
-  <tr><td>Documenti caricati</td><td>Buste paga in PDF (facoltative)</td><td>Estrazione automatica dei dati stipendiali, su tua richiesta</td></tr>
+  <tr><td>Documenti caricati</td><td>Buste paga in PDF (facoltative); i dati identificativi presenti nel testo vengono <strong>oscurati automaticamente</strong> prima dell'elaborazione AI</td><td>Estrazione automatica dei dati stipendiali, su tua richiesta</td></tr>
   <tr><td>Input vocale</td><td>Audio del microfono, <strong>elaborato esclusivamente sul dispositivo</strong>: la registrazione non lascia mai il telefono; solo il testo trascritto viene inviato ai nostri server per interpretare la spesa</td><td>Inserimento rapido delle spese a voce (facoltativo)</td></tr>
-  <tr><td>Dati tecnici</td><td>Identificativo utente, log tecnici minimi lato server (senza profilazione)</td><td>Sicurezza, prevenzione abusi, limiti di utilizzo</td></tr>
+  <tr><td>Dati tecnici</td><td>Identificativo utente e log tecnici minimi lato server</td><td>Sicurezza, prevenzione abusi, limiti di utilizzo</td></tr>
+  <tr><td>Statistiche d'uso</td><td>Eventi di utilizzo dell'app e identificatori di istanza raccolti tramite <strong>Google Analytics for Firebase</strong> (es. schermate visitate, funzioni usate)</td><td>Analisi aggregata dell'uso dell'app e miglioramento del servizio; nessuna finalità pubblicitaria</td></tr>
 </table>
-<p>Quid <strong>non</strong> raccoglie dati di localizzazione, contatti, pubblicità o identificatori di tracciamento. Non è presente alcuna pubblicità.</p>
+<p>Quid <strong>non</strong> raccoglie dati di localizzazione né contatti, e <strong>non contiene pubblicità</strong>. I dati statistici non sono usati per pubblicità né condivisi per finalità di marketing.</p>
 
 <h2>3. Approvazione degli account</h2>
-<p>Durante la fase di test chiuso le nuove registrazioni sono soggette ad <strong>approvazione manuale</strong> da parte del Titolare, che a tal fine visualizza in un pannello di amministrazione esclusivamente nome, cognome, email, stato della richiesta e tipo di piano. Il Titolare <strong>non accede</strong> tramite tale pannello ai tuoi dati finanziari, che restano protetti dalle regole di accesso per-utente del database. Lo stesso pannello è utilizzato per attivare o disattivare il piano Pro.</p>
+<p>Durante la fase di test chiuso le nuove registrazioni sono soggette ad <strong>approvazione manuale</strong> da parte del Titolare, che a tal fine visualizza in un pannello di amministrazione esclusivamente nome visualizzato, email, stato della richiesta, tipo di piano, data di registrazione e data di ultimo accesso. Il Titolare <strong>non accede</strong> tramite tale pannello ai tuoi dati finanziari, che restano protetti dalle regole di accesso per-utente del database. Lo stesso pannello è utilizzato per attivare o disattivare il piano Pro.</p>
 
 <h2>4. Dove sono conservati i dati</h2>
 <p>I dati sono conservati sull'infrastruttura <strong>Google Firebase / Google Cloud</strong> (database Firestore e Cloud Storage), protetti da regole di accesso che consentono a ciascun utente di leggere e scrivere esclusivamente i propri dati. Le API dell'app sono ospitate su <strong>Vercel</strong>.</p>
 
 <h2>5. Servizi di terze parti (responsabili del trattamento)</h2>
 <ul>
-  <li><strong>Google Firebase</strong> (Google Ireland Ltd.) — autenticazione, database, archiviazione file. <a href="https://firebase.google.com/support/privacy">Privacy Firebase</a></li>
+  <li><strong>Google Firebase</strong> (Google Ireland Ltd.) — autenticazione, database, archiviazione file e statistiche d'uso (Google Analytics for Firebase). <a href="https://firebase.google.com/support/privacy">Privacy Firebase</a></li>
   <li><strong>Vercel Inc.</strong> — hosting delle API. <a href="https://vercel.com/legal/privacy-policy">Privacy Vercel</a></li>
   <li><strong>Anthropic</strong> — elaborazione AI di testi da te forniti (es. testo della busta paga o della spesa dettata) per estrarne i dati; i contenuti non vengono usati per addestrare modelli. <a href="https://www.anthropic.com/legal/privacy">Privacy Anthropic</a></li>
 </ul>
